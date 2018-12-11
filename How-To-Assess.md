@@ -2,7 +2,8 @@
 The first step is to identify a security risk that needs to be rated. The tester needs to gather information about the threat agent involved, the attack that will be used, the vulnerability involved, and the impact of a successful exploit on the business<br>
 Tools : [OWASP ZAP](https://github.com/zaproxy/zaproxy/wiki/Downloads) ,
 [Burpsuite](https://portswigger.net/burp/communitydownload) ,
- [OWASP Dependency Check](https://www.owasp.org/index.php/OWASP_Dependency_Check)-> OWASP Top 10 2017 A9:2017-Using Components with Known Vulnerabilities
+ [OWASP Dependency Check](https://www.owasp.org/index.php/OWASP_Dependency_Check)-> OWASP Top 10 2017 A9:2017-Using Components with Known Vulnerabilities ,
+[OWASP Nettacker](https://github.com/zdresearch/OWASP-Nettacker)
 
 
 
