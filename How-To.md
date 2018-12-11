@@ -296,3 +296,5 @@ Tools : [OWASP ZAP](https://github.com/zaproxy/zaproxy/wiki/Downloads) ,
 <p>&nbsp;</p>
 
 Overall Risk Severity = Likelihood x Impact
+
+https://github.com/OWASP/RiskAssessmentFramework/blob/master/xls/OWASP%20Risk%20Rating%20Beta%201.xlsx
