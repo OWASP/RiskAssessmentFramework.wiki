@@ -1,4 +1,4 @@
-Likelihood factors
+**Likelihood factors**
 
 <table style="height: 247px;" width="612">
 <tbody>
