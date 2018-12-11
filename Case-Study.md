@@ -141,3 +141,149 @@
 </tbody>
 </table>
 <p>&nbsp;</p>
+
+**Impact factors**
+
+<table style="height: 247px;" width="612">
+<tbody>
+<tr>
+<td style="width: 54.1667px;" rowspan="2">Top 10 OWASP 2017</td>
+<td style="width: 237.783px;" colspan="4"><strong><em>Technical Impact</em></strong></td>
+<td style="width: 281.95px;" colspan="4"><strong><em>&nbsp; Business Impact</em></strong></td>
+<td style="width: 10.1px;" rowspan="2"><strong>Score</strong></td>
+</tr>
+<tr>
+<td style="width: 38.6667px;"><em>Loss of confidentiality</em></td>
+<td style="width: 51.7167px;"><em>Loss of integrity</em></td>
+<td style="width: 94px;"><em>Loss of availability</em></td>
+<td style="width: 35.4px;"><em>Loss of accountability</em></td>
+<td style="width: 74px;"><em>Financial damage</em></td>
+<td style="width: 61.2px;"><em>Reputation damage</em></td>
+<td style="width: 68.75px;"><em>Non-compliance</em></td>
+<td style="width: 60px;"><em>Privacy violation</em></td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Injection </em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Broken authentication</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Sensitive data exposure</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>XML external entities (XXE)</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Broken access control</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Security misconfiguration</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Cross-site scripting (XSS)</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Insecure deserialization</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Using components with known vulnerabilities</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 54.1667px;"><em>Insufficient logging and monitoring</em></td>
+<td style="width: 38.6667px;">&nbsp;</td>
+<td style="width: 51.7167px;">&nbsp;</td>
+<td style="width: 94px;">&nbsp;</td>
+<td style="width: 35.4px;">&nbsp;</td>
+<td style="width: 74px;">&nbsp;</td>
+<td style="width: 61.2px;">&nbsp;</td>
+<td style="width: 68.75px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 10.1px;">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+
+Overall Risk Severity = Likelihood x Impact
