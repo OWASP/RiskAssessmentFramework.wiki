@@ -1,3 +1,10 @@
+**Identifying a Risk**
+The first step is to identify a security risk that needs to be rated. The tester needs to gather information about the threat agent involved, the attack that will be used, the vulnerability involved, and the impact of a successful exploit on the business<br>
+Tools : [OWASP ZAP](https://github.com/zaproxy/zaproxy/wiki/Downloads) ,
+[Burpsuite](https://portswigger.net/burp/communitydownload) 
+
+
+
 **Likelihood factors**
 
 <table style="height: 247px;" width="612">
